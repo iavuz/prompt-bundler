@@ -1,0 +1,16 @@
+{
+  "name": "prompt-bundler",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Bundle prompt templates with partials into one resolved Markdown file.",
+  "author": "Mei K.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "check": "node --experimental-strip-types --check src/bundler.ts && node --experimental-strip-types --check src/cli.ts && node --experimental-strip-types --check tests/bundler.test.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
